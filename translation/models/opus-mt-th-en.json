@@ -1,0 +1,50 @@
+{
+ "id": "opus-mt-th-en",
+ "name": "OPUS-MT",
+ "family": "marian",
+ "from": [
+  "th"
+ ],
+ "to": "en",
+ "runtime": "1.28.2",
+ "licence": "Apache-2.0",
+ "source": "https://huggingface.co/Helsinki-NLP/opus-mt-th-en",
+ "files": [
+  {
+   "name": "meta.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-th/nmt.opus-mt-th-en.meta.json",
+   "sha256": "9d22a56fa76661340aed70b1b9050492634c957410c4bac38dca8fd42c27a4dd",
+   "size": 1250
+  },
+  {
+   "name": "encoder_model.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-th/nmt.opus-mt-th-en.encoder_model.onnx",
+   "sha256": "5c26d464b215d321f2ed61f37fea52b791b0e338b33e9d0bbd2c1025a8357286",
+   "size": 51424296
+  },
+  {
+   "name": "decoder_model_merged.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-th/nmt.opus-mt-th-en.decoder_model_merged.onnx",
+   "sha256": "64003fb86737caab9c84f27dcc2376cffa7fd1e8ca18116b97e0c00b88cb6907",
+   "size": 90517170
+  },
+  {
+   "name": "source.spm",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-th/nmt.opus-mt-th-en.source.spm",
+   "sha256": "01ecb88d0f92bbb20c21257b92e93e301a10971ecd60971e8e637bc3eacd9124",
+   "size": 1213743
+  },
+  {
+   "name": "target.spm",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-th/nmt.opus-mt-th-en.target.spm",
+   "sha256": "fc618401104178afa0e8d67d469a49f8e71cd3151c51d640a7003a1f71b16b1e",
+   "size": 810346
+  },
+  {
+   "name": "vocab.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-th/nmt.opus-mt-th-en.vocab.json",
+   "sha256": "0c199f23b384bedb69a496cd8d901d5d298d05a676cde5db15219a60cd2f5847",
+   "size": 2528379
+  }
+ ]
+}

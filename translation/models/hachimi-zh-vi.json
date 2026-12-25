@@ -1,0 +1,50 @@
+{
+ "id": "hachimi-zh-vi",
+ "name": "HachimiMT",
+ "family": "marian",
+ "from": [
+  "zh"
+ ],
+ "to": "vi",
+ "runtime": "1.28.2",
+ "licence": "CC-BY-4.0",
+ "source": "https://huggingface.co/ngocdang83/HachimiMT-60-zh-vi",
+ "files": [
+  {
+   "name": "meta.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.hachimi-zh-vi.meta.json",
+   "sha256": "e39d8e2548cc6de3ccf09ec75fc78c947a890fa32d7cd33b6f5ac504127e3af0",
+   "size": 630
+  },
+  {
+   "name": "encoder_model.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.hachimi-zh-vi.encoder_model.onnx",
+   "sha256": "5995350d03f43f8c01af06d8bbff3183aaaa4a1e3a2b6b6decbdabf64324c86f",
+   "size": 46692096
+  },
+  {
+   "name": "decoder_model_merged.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.hachimi-zh-vi.decoder_model_merged.onnx",
+   "sha256": "a47564c24c75663394f9eaa30f2f77652d009790975ec4ce71f24e7819860eab",
+   "size": 35828104
+  },
+  {
+   "name": "source.spm",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.hachimi-zh-vi.source.spm",
+   "sha256": "d1557335c5892d2f33c6a4864f3ae598b235f705a713e32ca020b9fadb99a99e",
+   "size": 606202
+  },
+  {
+   "name": "target.spm",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.hachimi-zh-vi.target.spm",
+   "sha256": "d1557335c5892d2f33c6a4864f3ae598b235f705a713e32ca020b9fadb99a99e",
+   "size": 606202
+  },
+  {
+   "name": "vocab.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.hachimi-zh-vi.vocab.json",
+   "sha256": "7f7783a5b312550f9185a9f698d5f548aaae7af8e879af8a1405e4ea52f47237",
+   "size": 589711
+  }
+ ]
+}

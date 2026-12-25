@@ -1,0 +1,50 @@
+{
+ "id": "opus-mt-ko-en",
+ "name": "OPUS-MT",
+ "family": "marian",
+ "from": [
+  "ko"
+ ],
+ "to": "en",
+ "runtime": "1.28.2",
+ "licence": "Apache-2.0",
+ "source": "https://huggingface.co/Helsinki-NLP/opus-mt-ko-en",
+ "files": [
+  {
+   "name": "meta.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-ko/nmt.opus-mt-ko-en.meta.json",
+   "sha256": "7d64a9cf369507222e503a9a3da6cebcfccd1363501f1ae3309e1ab06bc10651",
+   "size": 1250
+  },
+  {
+   "name": "encoder_model.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-ko/nmt.opus-mt-ko-en.encoder_model.onnx",
+   "sha256": "80ee8c546040943844e6e5c2ebae360a7973024696cf51114f14ca1108ec0976",
+   "size": 52803625
+  },
+  {
+   "name": "decoder_model_merged.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-ko/nmt.opus-mt-ko-en.decoder_model_merged.onnx",
+   "sha256": "cf7bc4b41d686b1408bb7a185ee98524b6af87c9ebec5c2ee0628b5fa2e9f09a",
+   "size": 93300074
+  },
+  {
+   "name": "source.spm",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-ko/nmt.opus-mt-ko-en.source.spm",
+   "sha256": "c9496f7c2be9aecb84c751ae9f35a875915dde8e3892f652a5c76811ab2a0f49",
+   "size": 841805
+  },
+  {
+   "name": "target.spm",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-ko/nmt.opus-mt-ko-en.target.spm",
+   "sha256": "f1531ac8576fe64267dfca0dc33950a6e9a2d3fd9e05346558ad7ea5ee0e65bf",
+   "size": 813126
+  },
+  {
+   "name": "vocab.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/stream-player-models-2026.12.25-ko/nmt.opus-mt-ko-en.vocab.json",
+   "sha256": "d42e3838e7ed0e43785fa013ef22ab4d382248cdf4e959c46a2b48db5eb019e9",
+   "size": 1719866
+  }
+ ]
+}

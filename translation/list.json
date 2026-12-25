@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "version": "2026.12.25",
+ "languages": [
+  {"code": "en", "names": {"en": "English", "vi": "Tiếng Anh"}, "spaces": true},
+  {"code": "zh", "names": {"en": "Chinese", "vi": "Tiếng Trung"}, "shared_letters": ["4E00-9FFF"], "spaces": false},
+  {"code": "ja", "names": {"en": "Japanese", "vi": "Tiếng Nhật"}, "letters": ["3041-30FA", "30FC-30FF", "FF66-FF9D"], "shared_letters": ["4E00-9FFF"], "spaces": false},
+  {"code": "th", "names": {"en": "Thai", "vi": "Tiếng Thái"}, "letters": ["0E01-0E5B"], "spaces": true},
+  {"code": "ko", "names": {"en": "Korean", "vi": "Tiếng Hàn"}, "letters": ["AC00-D7A3", "1100-11FF", "3131-318E"], "spaces": true}
+ ],
+ "models": [
+  "envit5",
+  "hachimi-zh-vi",
+  "opus-mt-ja-en",
+  "opus-mt-th-en",
+  "opus-mt-ko-en"
+ ]
+}
