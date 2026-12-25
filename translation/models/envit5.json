@@ -1,0 +1,40 @@
+{
+ "id": "envit5",
+ "name": "envit5",
+ "family": "t5",
+ "from": [
+  "en"
+ ],
+ "to": "vi",
+ "runtime": "1.28.2",
+ "licence": "OpenRAIL",
+ "source": "https://huggingface.co/VietAI/envit5-translation",
+ "input_prefix": "en: ",
+ "output_prefix": "vi:",
+ "files": [
+  {
+   "name": "meta.json",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.envit5.meta.json",
+   "sha256": "2bfe246458bbebea96f73ec197b3f720384ffd799279ed4913f6afeaed43b0d2",
+   "size": 2143
+  },
+  {
+   "name": "encoder_model.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.envit5.encoder_model.onnx",
+   "sha256": "ae3f6e2e0536184e0b20844816c1c4851c996366ba16a2e25c51edba2d82eaca",
+   "size": 124127916
+  },
+  {
+   "name": "decoder_model_merged.onnx",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.envit5.decoder_model_merged.onnx",
+   "sha256": "28786462cfb3c25e967ac20f40d5a70165846b00380767cfaf5c834a2dbe34f1",
+   "size": 191560982
+  },
+  {
+   "name": "spiece.model",
+   "url": "https://github.com/thanhngochoang/image-generator-model/releases/download/voicetrans-models-2026.12.24-ja/nmt.envit5.spiece.model",
+   "sha256": "3b4eda923bbac1726e8fda66254a8783ecc705be5577149ee8c98074efdb5de5",
+   "size": 1102207
+  }
+ ]
+}

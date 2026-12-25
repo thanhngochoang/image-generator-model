@@ -90,3 +90,8 @@ Rebuild: `python stickers/photos/make_real_stickers.py stickers/photos/src <isne
 - **Reproduce:** `beat/src/convert.py` (export), `beat/src/quant_eval.py <scripts dir> wo` (quantize + synthetic gate), `beat/src/real_eval.py <scripts dir> <folder of mp3>` (real-music gate). Python 3.12 with `torch`, `torchaudio`, `onnx`, `onnxruntime==1.32.0`, `numpy`, `pillow`, `av`, and `beat-this` from github.com/CPJKU/beat_this.
 
 Download (release `beat-2026.11.23`): `beat_this_small0_int8w.onnx`.
+
+## Translation models (`translation/`)
+
+The models that Stream Player translates subtitles into Vietnamese with, the list that apps read once a day to learn about new ones, and
+their tests. See [translation/README.md](translation/README.md).
